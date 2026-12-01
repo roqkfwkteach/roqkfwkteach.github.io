@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a192f">
+  <meta name="description" content="사람을 위한 기술을 만드는 소프트웨어 개발자 김민수의 소개 페이지입니다.">
+  <title>김민수 | 사람을 위한 기술</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <aside class="profile-sidebar" aria-label="프로필 및 페이지 메뉴">
+      <a class="wordmark" href="#home" aria-label="김민수 소개 페이지 처음으로">
+        <span class="wordmark-icon" aria-hidden="true">M</span>
+        <span>MIN SU KIM</span>
+      </a>
+
+      <div class="sidebar-intro">
+        <p class="eyebrow"><span class="status-dot"></span> SOFTWARE DEVELOPER</p>
+        <h1>안녕하세요,<br>김민수입니다<span class="accent">.</span></h1>
+        <p class="sidebar-summary">사용자에게 진짜 도움이 되는 서비스를 고민하는 소프트웨어 개발자입니다.</p>
+      </div>
+
+      <nav class="section-nav" aria-label="페이지 메뉴">
+        <a class="nav-link" href="#home"><span>01</span> 시작</a>
+        <a class="nav-link" href="#about"><span>02</span> 소개</a>
+        <a class="nav-link" href="#values"><span>03</span> 생각</a>
+      </nav>
+
+      <p class="sidebar-note">사람을 위한 기술을 만듭니다.</p>
+    </aside>
+
+    <main class="main-content">
+      <header class="content-header">
+        <span class="header-label">자기소개 <span aria-hidden="true">/</span> PORTFOLIO</span>
+        <button class="theme-toggle" type="button" aria-label="밝은 테마로 전환" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+          <span class="theme-label">테마</span>
+        </button>
+      </header>
+
+      <section class="hero content-section" id="home" aria-labelledby="hero-title">
+        <p class="eyebrow section-kicker"><span class="kicker-number">01.</span> THE INTRODUCTION</p>
+        <h2 id="hero-title">사람을 위한<br><span class="accent">기술</span>을 만듭니다<span class="accent">.</span></h2>
+        <p class="hero-description">안녕하세요, 김민수입니다. 기술을 통해 사용자에게 진짜 도움이 되는 서비스를 만들고 싶습니다.</p>
+        <a class="scroll-link" href="#about">
+          <span class="scroll-line" aria-hidden="true"></span>
+          조금 더 알아보기
+          <span aria-hidden="true">↓</span>
+        </a>
+        <span class="hero-decoration" aria-hidden="true">M<span>.</span></span>
+      </section>
+
+      <section class="about content-section" id="about" aria-labelledby="about-title">
+        <p class="eyebrow section-kicker"><span class="kicker-number">02.</span> ABOUT ME</p>
+        <div class="about-heading">
+          <h2 class="section-title" id="about-title">사용자에게 진짜 도움이 되는<br>서비스를 고민합니다<span class="accent">.</span></h2>
+          <figure class="profile-photo">
+            <div class="profile-photo-frame">
+              <img src="실습용 프로필 이미지.jpg" alt="눈 내리는 배경 앞의 분홍색 캐릭터">
+            </div>
+            <figcaption><span>PROFILE</span><span>MIN SU KIM</span></figcaption>
+          </figure>
+        </div>
+        <div class="about-copy">
+          <p>저는 <strong>사람을 위한 기술</strong>을 만드는 소프트웨어 개발자 김민수입니다.</p>
+          <p>사용자가 무엇을 필요로 하는지, 그리고 만든 서비스가 어떻게 도움이 될 수 있을지 고민합니다. 기술의 결과가 사람들에게 의미 있는 경험으로 이어지도록 살펴보는 것이 중요합니다.</p>
+        </div>
+      </section>
+
+      <section class="values content-section" id="values" aria-labelledby="values-title">
+        <p class="eyebrow section-kicker"><span class="kicker-number">03.</span> WHAT MATTERS</p>
+        <h2 class="section-title" id="values-title">만들기 전에 생각하는 것<span class="accent">.</span></h2>
+        <div class="principle-card">
+          <span class="principle-index">MY PRINCIPLE <span>— 01</span></span>
+          <p class="principle-quote">“이 서비스는<br><span>누구에게 어떤 도움</span>을 줄까요?”</p>
+          <p class="principle-note">사용자의 필요에서 출발해, 실제 도움이 되는 서비스를 고민합니다.</p>
+          <button class="copy-button" type="button" data-copy="사람을 위한 기술을 만듭니다.">핵심 문장 복사 <span aria-hidden="true">↗</span></button>
+          <span class="principle-symbol" aria-hidden="true">↗</span>
+        </div>
+      </section>
+
+      <footer class="content-footer">
+        <span>김민수 <span class="footer-divider">·</span> 소프트웨어 개발자</span>
+        <a href="#home">처음으로 <span aria-hidden="true">↑</span></a>
+      </footer>
+    </main>
+  </div>
+
+  <p class="toast" role="status" aria-live="polite"></p>
+</body>
+</html>
